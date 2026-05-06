@@ -1,0 +1,7 @@
+/Volumes/shashank/Self/Practice/CocosProjects/Ads_Firebase_Demo/build/ios/proj/CMakeFiles/builtin-res.dir
+/Volumes/shashank/Self/Practice/CocosProjects/Ads_Firebase_Demo/build/ios/proj/CMakeFiles/cocos_engine.dir
+/Volumes/shashank/Self/Practice/CocosProjects/Ads_Firebase_Demo/build/ios/proj/CMakeFiles/genbindings.dir
+/Volumes/shashank/Self/Practice/CocosProjects/Ads_Firebase_Demo/build/ios/proj/CMakeFiles/Ads_Firebase_Demo-mobile.dir
+/Volumes/shashank/Self/Practice/CocosProjects/Ads_Firebase_Demo/build/ios/proj/CMakeFiles/ALL_BUILD.dir
+/Volumes/shashank/Self/Practice/CocosProjects/Ads_Firebase_Demo/build/ios/proj/boost/container/CMakeFiles/boost_container.dir
+/Volumes/shashank/Self/Practice/CocosProjects/Ads_Firebase_Demo/build/ios/proj/boost/container/CMakeFiles/ALL_BUILD.dir

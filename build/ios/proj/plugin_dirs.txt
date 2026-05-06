@@ -1,0 +1,3 @@
+# directories for searching native plugins
+/Volumes/shashank/Self/Practice/CocosProjects/Ads_Firebase_Demo/native
+/Volumes/shashank/Self/Practice/CocosProjects/Ads_Firebase_Demo/extensions

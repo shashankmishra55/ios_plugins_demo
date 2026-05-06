@@ -1,0 +1,16 @@
+PODS:
+  - UnityAds (4.4.0)
+
+DEPENDENCIES:
+  - UnityAds
+
+SPEC REPOS:
+  trunk:
+    - UnityAds
+
+SPEC CHECKSUMS:
+  UnityAds: 1b14bebcad501eb9d13af53bf92813c85c825877
+
+PODFILE CHECKSUM: 7b91932b6cc942e8222cabf2987860e6acabe5cf
+
+COCOAPODS: 1.16.2
